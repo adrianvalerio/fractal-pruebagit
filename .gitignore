@@ -1,0 +1,48 @@
+# Compilación y salida
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# Archivos de usuario de IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archivos temporales
+*.tmp
+*.log
+*.vspscc
+*.vssscc
+*.cache
+*.db
+*.bak
+*.orig
+
+# Configuración local de .NET
+*.local.json
+
+# Archivos de configuración de Rider / IntelliJ
+.idea/
+*.iml
+
+# Archivos de sistema
+Thumbs.db
+Desktop.ini
+
+# Archivos de entorno
+.env
+.env.*
+
+# Archivos de publicación
+publish/
+dist/
+wwwroot/
+
+# Archivos de dependencias
+node_modules/
+packages/
